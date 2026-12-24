@@ -42,3 +42,7 @@ next-env.d.ts
 
 # 외부 보고서 (저장소에 올리지 않음)
 *.docx
+
+# 네이버 블로그 받아 둔 글 (scripts/fetch-blog.mjs)
+/.blog-cache/
+CLAUDE.local.md

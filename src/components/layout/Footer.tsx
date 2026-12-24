@@ -29,7 +29,7 @@ export default function Footer() {
         </nav>
         <p className="font-bold text-lg mb-1">{SITE.name}</p>
         <p className="text-sm text-[#8ec4aa]">
-          경기도 군포시 당동 971-2번지 4층 | {SITE.phone}
+          {SITE.address.full} | {SITE.phone}
         </p>
         <p className="text-xs text-[#6a9e88] mt-4">
           © 2016–{new Date().getFullYear()} {SITE.name}. All rights reserved.

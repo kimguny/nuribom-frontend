@@ -176,7 +176,7 @@ export default function TourPage() {
                     <div className="relative w-full h-full overflow-hidden shadow-xl">
                       <ShimmerImage
                         src={photo.src}
-                        alt={photo.label}
+                        alt={`누리봄 아동청소년발달연구소 ${photo.label}`}
                         fill
                         className="object-cover"
                       />
@@ -245,7 +245,7 @@ export default function TourPage() {
           >
             <Image
               src={PHOTOS[lightbox].src}
-              alt={PHOTOS[lightbox].label}
+              alt={`누리봄 아동청소년발달연구소 ${PHOTOS[lightbox].label}`}
               fill
               className="object-contain"
             />

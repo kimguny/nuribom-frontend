@@ -36,6 +36,32 @@ const ASSESSMENTS = [
     ],
   },
   {
+    title: "한국어읽기검사(KOLRA)",
+    subtitle: "KOREAN LANGUAGE-BASED READING ASSESSMENT",
+    description:
+      "초등학생의 읽기능력을 종합적으로 평가하는 검사입니다. 글자를 소리로 바꾸는 해독, 읽기 유창성, 읽기이해, 듣기이해·언어 능력과 음운처리·쓰기 능력을 선별·핵심·상세 검사 단계로 살펴보고, 읽기 어려움(난독증)이 어느 과정에서 생기는지 확인해 중재 방향을 정합니다.",
+    targets: [
+      "비슷한 글자를 혼동하거나 낯선 단어를 읽기 어려워하는 아동",
+      "글을 읽는 속도가 지나치게 느리거나 끊김이 많은 아동",
+      "글자는 읽지만 내용을 이해하기 어려워하는 아동",
+      "난독증 여부와 읽기 어려움의 유형 확인이 필요한 아동",
+    ],
+    blogUrl: "https://blog.naver.com/nuribom4242/224409345932",
+  },
+  {
+    title: "종합주의력검사(CAT)",
+    subtitle: "COMPREHENSIVE ATTENTION TEST",
+    description:
+      "아동·청소년·성인의 주의력을 종합적으로 평가하는 검사입니다. 단순선택(시각·청각), 억제지속, 간섭선택, 분할주의력과 작업기억력 등 5가지 주의력을 6가지 검사로 평가해 주의력·집중력·충동성을 객관적으로 확인합니다.",
+    targets: [
+      "주의가 쉽게 흐트러지거나 집중 시간이 짧은 아동·청소년",
+      "충동성이나 과잉행동으로 ADHD가 의심되는 경우",
+      "학습할 때 주변 자극에 쉽게 방해받는 경우",
+      "우울·불안·스트레스로 집중력이 떨어진 청소년·성인",
+    ],
+    blogUrl: "https://blog.naver.com/nuribom4242/223729040733",
+  },
+  {
     title: "발달평가",
     subtitle: "DEVELOPMENTAL ASSESSMENT",
     description:
@@ -107,6 +133,16 @@ export default function AssessmentPage() {
                       ))}
                     </ul>
                   </div>
+                  {"blogUrl" in item && (
+                    <a
+                      href={item.blogUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-block text-sm text-[#5a7a48] underline underline-offset-4 hover:text-[#3f5a32]"
+                    >
+                      블로그에서 자세히 보기 →
+                    </a>
+                  )}
                 </div>
               </div>
             </div>

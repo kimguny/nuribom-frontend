@@ -1,4 +1,5 @@
 import KakaoMap from "@/components/KakaoMap";
+import { SITE } from "@/constants/site";
 
 export default function Contact() {
   return (
@@ -33,8 +34,8 @@ export default function Contact() {
             </div>
             <div>
               <p className="text-sm text-gray-900">주소</p>
-              <p className="font-medium">경기도 군포시 당동 971-2번지 4층</p>
-              <p className="text-sm text-gray-900">(당동중학교 맞은편 굿모닝 한의원건물 4층)</p>
+              <p className="font-medium">{SITE.address.full}</p>
+              <p className="text-sm text-gray-900">(지번 {SITE.address.lot} · {SITE.address.landmark})</p>
             </div>
           </div>
         </div>

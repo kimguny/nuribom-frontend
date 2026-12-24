@@ -1,9 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 
 export default function Hero() {
-  const [videoLoaded, setVideoLoaded] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -24,23 +23,30 @@ export default function Hero() {
     <section className="flex flex-col items-center md:mt-16">
       {/* 배경 영상 히어로 */}
       <div className="relative w-full h-[55vh] md:h-[80vh] flex items-center justify-center overflow-hidden">
-        {!videoLoaded && <div className="absolute inset-0 shimmer z-10" />}
+        {/* 영상이 준비될 때까지 첫 장면 사진(poster)을 바로 보여 준다 — 빈 화면·shimmer 대기 없음 */}
         <video
           ref={videoRef}
           className="absolute inset-0 w-full h-full object-cover"
-          src="/videos/hero-new.mp4"
+          poster="/images/shared/hero-poster.jpg"
           autoPlay
           muted
           loop
           playsInline
           preload="auto"
-          onPlaying={() => setVideoLoaded(true)}
-        />
+        >
+          {/* 모바일은 720p(약 0.7MB), 그 외는 1080p(약 1.5MB) */}
+          <source src="/videos/hero-720.mp4" type="video/mp4" media="(max-width: 767px)" />
+          <source src="/videos/hero.mp4" type="video/mp4" />
+        </video>
         <div className="relative w-full max-w-5xl pl-6 pr-12 pt-16 pb-20 flex flex-col items-start z-10">
-          <h1 className="text-2xl md:text-3xl font-bold text-white leading-snug text-left break-keep [text-shadow:_0_2px_6px_rgba(0,0,0,0.5),_0_4px_12px_rgba(0,0,0,0.3)]">
+          {/* H1 은 무엇을 하는 곳인지, 슬로건은 그 아래 부제로 둔다 (검색 결과·AI 답변이 페이지 주제를 읽는 기준) */}
+          <h1 className="text-sm md:text-base font-semibold text-white/90 mb-3 tracking-wide [text-shadow:_0_2px_6px_rgba(0,0,0,0.5)]">
+            군포 당동 아동청소년발달연구소 누리봄
+          </h1>
+          <p className="text-2xl md:text-3xl font-bold text-white leading-snug text-left break-keep [text-shadow:_0_2px_6px_rgba(0,0,0,0.5),_0_4px_12px_rgba(0,0,0,0.3)]">
             아이의 <span className="font-extrabold text-3xl md:text-4xl drop-shadow-lg">성장</span>을 지켜보는 <span className="font-extrabold text-3xl md:text-4xl drop-shadow-lg">부모의 마음</span>으로<br />
             아이의 손을 잡고, 성장의 길을 <span className="font-extrabold text-3xl md:text-4xl drop-shadow-lg">함께</span>합니다.
-          </h1>
+          </p>
         </div>
       </div>
     </section>

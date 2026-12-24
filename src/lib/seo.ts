@@ -54,7 +54,7 @@ export const PAGE_SEO = {
   directions: {
     path: "/directions",
     title: "오시는 길·주차 (군포 당동중 맞은편) | 누리봄",
-    description: "경기도 군포시 당동 971-2 4층, 당동중학교 맞은편. 주차 안내와 운영시간(평일 10~20시, 토 9~17시)을 안내합니다.",
+    description: "경기도 군포시 용호1로16번길 1 4층(당동중학교 맞은편). 주차 안내와 운영시간(평일 10~20시, 토 9~17시)을 안내합니다.",
   },
   tour: {
     path: "/tour",
@@ -64,7 +64,7 @@ export const PAGE_SEO = {
   assessment: {
     path: "/assessment",
     title: "아동 심리검사·언어평가·지능검사 | 군포 누리봄",
-    description: "언어평가, 놀이평가, 웩슬러 지능검사, 발달평가, 종합심리검사. 검사가 필요한 아동과 진행 방법, 바우처 신청용 평가를 안내합니다.",
+    description: "언어평가, 놀이평가, 웩슬러 지능검사, 한국어읽기검사(KOLRA·난독증), 종합주의력검사(CAT), 발달평가, 종합심리검사. 검사가 필요한 아동과 바우처 신청용 평가를 안내합니다.",
   },
   programs: {
     path: "/programs",

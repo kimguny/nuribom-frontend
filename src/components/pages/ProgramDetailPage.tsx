@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import type { Program } from "@/types/program";
 import ShimmerImage from "@/components/ui/ShimmerImage";
 
@@ -9,6 +10,28 @@ const PROGRAM_SUBTITLES: Record<string, string> = {
   미술치료: "ART THERAPY",
   인지학습: "COGNITIVE LEARNING",
   "사회성 그룹치료": "SOCIAL GROUP THERAPY",
+};
+
+// 프로그램 페이지에서 관련 검사·바우처 페이지로 잇는 내부 링크. 각 바우처 페이지에 적힌 제공 서비스 기준.
+const RELATED_LINKS: Record<string, { label: string; href: string }[]> = {
+  "speech-therapy": [
+    { label: "언어평가 등 검사 프로그램", href: "/assessment" },
+    { label: "우리아이심리지원서비스 바우처", href: "/voucher/child" },
+  ],
+  "play-therapy": [
+    { label: "심리(놀이)평가 등 검사 프로그램", href: "/assessment" },
+    { label: "우리아이심리지원서비스 바우처", href: "/voucher/child" },
+  ],
+  "art-therapy": [
+    { label: "우리아이심리지원서비스 바우처", href: "/voucher/child" },
+  ],
+  cognitive: [
+    { label: "지능검사 등 검사 프로그램", href: "/assessment" },
+    { label: "우리아이심리지원서비스 바우처", href: "/voucher/child" },
+  ],
+  "social-group": [
+    { label: "아동비전형성지원서비스 바우처 (그룹 프로그램)", href: "/voucher/vision" },
+  ],
 };
 
 export default function ProgramDetailPage({ program }: { program: Program }) {
@@ -72,7 +95,7 @@ export default function ProgramDetailPage({ program }: { program: Program }) {
                     <div key={i} className="relative w-full aspect-[4/3] overflow-hidden">
                       <ShimmerImage
                         src={src}
-                        alt={`${program.title} 치료실 사진 ${i + 1}`}
+                        alt={`누리봄 ${program.title} 치료실 내부 ${i + 1}`}
                         fill
                         className="object-cover"
                       />
@@ -83,6 +106,21 @@ export default function ProgramDetailPage({ program }: { program: Program }) {
             </div>
           ) : (
             <p className="text-gray-600">프로그램 내용을 준비 중입니다.</p>
+          )}
+
+          {RELATED_LINKS[program.slug] && (
+            <div className="mt-12 pt-8 border-t border-gray-200 text-sm text-gray-900">
+              <p className="font-semibold mb-3">함께 보면 좋은 안내</p>
+              <ul className="space-y-2">
+                {RELATED_LINKS[program.slug].map((link) => (
+                  <li key={link.href}>
+                    <Link href={link.href} className="text-[#5a7a48] underline underline-offset-4 hover:text-[#3f5a32]">
+                      {link.label} →
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           )}
         </div>
       </div>

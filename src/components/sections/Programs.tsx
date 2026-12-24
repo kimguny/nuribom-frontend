@@ -76,7 +76,7 @@ export default function Programs() {
                           <div key={i} className="relative w-full aspect-[4/3] rounded-xl overflow-hidden">
                             <ShimmerImage
                               src={src}
-                              alt={`${program.title} 치료실 사진 ${i + 1}`}
+                              alt={`누리봄 ${program.title} 치료실 내부 ${i + 1}`}
                               fill
                               className="object-cover"
                             />

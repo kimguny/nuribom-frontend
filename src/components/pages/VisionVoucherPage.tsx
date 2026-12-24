@@ -48,7 +48,7 @@ export default function VisionVoucherPage() {
           <div className="space-y-4 text-gray-900 leading-relaxed">
             <p>
               군포시 아동비전형성지원 바우처 전문기관 누리봄아동청소년발달연구소입니다.
-              2024년부터 아동비전형성지원 바우처를 다시 진행하게 되었으며,
+              현재 아동비전형성지원 바우처를 제공하고 있으며,
               중위소득 기준이 120%에서 140%로 확대되어 더 많은 가정이 혜택을 받으실 수 있습니다.
             </p>
             <p>

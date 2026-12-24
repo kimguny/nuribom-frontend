@@ -15,3 +15,13 @@ body {
   background-size: 800px 100%;
   animation: shimmer 1.5s infinite linear;
 }
+
+/* 고정 배경(parallax)은 모바일·태블릿 브라우저에서 그려지지 않거나(회색 화면) 스크롤이 끊긴다.
+   터치 기기와 좁은 화면에서는 일반 배경으로 바꾼다. */
+@media (hover: none), (max-width: 767px) {
+  /* React 는 인라인 style 을 공백 없이(background-attachment:fixed) 쓴다 */
+  [style*="background-attachment:fixed"],
+  [style*="background-attachment: fixed"] {
+    background-attachment: scroll !important;
+  }
+}

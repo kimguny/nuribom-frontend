@@ -7,11 +7,14 @@ export const SITE = {
   ogImage: "/og/og-default.jpg",
   phone: "031-454-9999",
   mobile: "010-4229-9994",
-  // 도로명 주소 확인 전까지 지번 주소를 쓴다.
+  // 도로명 주소는 네이버 블로그 글 하단의 공식 주소(2026-12 기준)를 따른다.
   address: {
     region: "경기도",
     locality: "군포시",
-    street: "당동 971-2 4층",
+    street: "용호1로16번길 1 4층 401호",
+    full: "경기도 군포시 용호1로16번길 1, 4층 401호",
+    lot: "당동 971-2",
+    landmark: "당동중학교 맞은편 굿모닝 한의원 건물 4층",
   },
   foundingDate: "2016-08",
   areaServed: ["군포시", "안양시", "의왕시"],

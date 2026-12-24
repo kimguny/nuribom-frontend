@@ -1,3 +1,17 @@
+const PARTNERS: { year?: string; name: string }[] = [
+  { year: "2017", name: "보건복지부 지정 사회서비스 바우처 제공기관" },
+  { year: "2020", name: "군포시 드림스타트 협약기관" },
+  { year: "2021", name: "군포시육아종합지원센터 협약" },
+  { year: "2022", name: "안산시아동보호전문기관 협약" },
+  { year: "2026", name: "킨더하임어린이집 업무협약" },
+  { year: "2026", name: "군포시매화종합사회복지관 경계선 지능인 평생학습 지원사업 「하루, 한걸음」 검사 위탁계약" },
+  { name: "경기도군포의왕교육지원청 Wee센터 심리상담치료 연계기관 지정" },
+  { name: "경기도 군포시아동보호전문기관 업무협약" },
+  { name: "안양시가정어린이집연합회 업무협약" },
+  { name: "굿네이버스 경원본부 협력기관" },
+  { name: "EAP 전문기업 (주)다인 상담 업무협약" },
+];
+
 export default function AboutPage() {
   return (
     <main className="pt-16 min-h-screen">
@@ -50,6 +64,19 @@ export default function AboutPage() {
               누리봄아동청소년발달연구소<br />
               소장 엄은영
             </p>
+          </div>
+
+          {/* 협력·지정 기관 — 네이버 블로그 공지 기준. 연도는 글에 적힌 것만 표기 */}
+          <div className="border-t border-gray-200 pt-12 text-gray-900">
+            <h2 className="text-xl font-bold mb-6">협력 기관</h2>
+            <ul className="space-y-3 text-sm leading-relaxed">
+              {PARTNERS.map((partner) => (
+                <li key={partner.name} className="flex gap-4">
+                  <span className="w-16 flex-shrink-0 text-[#5a9478] font-semibold">{partner.year ?? ""}</span>
+                  <span>{partner.name}</span>
+                </li>
+              ))}
+            </ul>
           </div>
 
         </div>
