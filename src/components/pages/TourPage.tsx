@@ -125,7 +125,7 @@ export default function TourPage() {
         <div className="absolute inset-0 bg-black/50" />
         <div className="relative text-center">
           <h1 className="text-3xl md:text-4xl font-bold text-white tracking-wide">센터 둘러보기</h1>
-          <p className="text-white/70 text-xs mt-2 tracking-widest">CENTER TOUR</p>
+          <p className="text-white/85 text-xs mt-2 tracking-widest">CENTER TOUR</p>
         </div>
       </div>
 
@@ -224,7 +224,7 @@ export default function TourPage() {
         >
           {/* 닫기 */}
           <button
-            className="absolute top-5 right-5 text-white/70 hover:text-white text-3xl leading-none z-10"
+            className="absolute top-5 right-5 text-white/85 hover:text-white text-3xl leading-none z-10"
             onClick={() => setLightbox(null)}
           >
             ✕
@@ -232,7 +232,7 @@ export default function TourPage() {
 
           {/* 이전 */}
           <button
-            className="absolute left-4 top-1/2 -translate-y-1/2 text-white/70 hover:text-white text-5xl z-10 px-2"
+            className="absolute left-4 top-1/2 -translate-y-1/2 text-white/85 hover:text-white text-5xl z-10 px-2"
             onClick={(e) => { e.stopPropagation(); setLightbox((i) => i !== null ? (i - 1 + COUNT) % COUNT : null); }}
           >
             ‹
@@ -253,7 +253,7 @@ export default function TourPage() {
 
           {/* 다음 */}
           <button
-            className="absolute right-4 top-1/2 -translate-y-1/2 text-white/70 hover:text-white text-5xl z-10 px-2"
+            className="absolute right-4 top-1/2 -translate-y-1/2 text-white/85 hover:text-white text-5xl z-10 px-2"
             onClick={(e) => { e.stopPropagation(); setLightbox((i) => i !== null ? (i + 1) % COUNT : null); }}
           >
             ›

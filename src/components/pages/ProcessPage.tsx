@@ -53,7 +53,7 @@ export default function ProcessPage() {
         <div className="absolute inset-0 bg-black/45" />
         <div className="relative text-center">
           <h1 className="text-3xl md:text-4xl font-bold text-white tracking-wide">프로그램 프로세스</h1>
-          <p className="text-white/70 text-xs mt-2 tracking-widest">PROGRAM PROCESS</p>
+          <p className="text-white/85 text-xs mt-2 tracking-widest">PROGRAM PROCESS</p>
         </div>
       </div>
 
@@ -68,7 +68,7 @@ export default function ProcessPage() {
               {STEPS.map((step, index) => (
                 <div key={step.number} className="relative flex gap-8">
                   {/* 번호 원 */}
-                  <div className="relative z-10 flex-shrink-0 w-12 h-12 rounded-full bg-[#6b9e5a] flex items-center justify-center">
+                  <div className="relative z-10 flex-shrink-0 w-12 h-12 rounded-full bg-[#4f7a3f] flex items-center justify-center">
                     <span className="text-white text-xs font-bold">{step.number}</span>
                   </div>
 
@@ -77,7 +77,7 @@ export default function ProcessPage() {
                     <h2 className="text-base font-bold text-gray-900 mt-2.5">{step.title}</h2>
                     <p className="text-sm text-gray-900 mt-1 leading-relaxed">{step.description}</p>
                     {step.sub && (
-                      <p className="text-xs text-[#6b9e5a] mt-2 whitespace-pre-line">{step.sub}</p>
+                      <p className="text-xs text-[#4a7a3a] mt-2 whitespace-pre-line">{step.sub}</p>
                     )}
                   </div>
                 </div>

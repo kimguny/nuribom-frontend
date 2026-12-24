@@ -17,7 +17,7 @@ export default function DirectionsPage() {
         <div className="absolute inset-0 bg-black/45" />
         <div className="relative text-center">
           <h1 className="text-3xl md:text-4xl font-bold text-white tracking-wide">오시는 길</h1>
-          <p className="text-white/70 text-xs mt-2 tracking-widest">DIRECTIONS</p>
+          <p className="text-white/85 text-xs mt-2 tracking-widest">DIRECTIONS</p>
         </div>
       </div>
 
@@ -36,7 +36,7 @@ export default function DirectionsPage() {
             </div>
             <div>
               <p className="text-sm text-gray-900 mb-1">전화</p>
-              <p className="font-medium">031-454-9999 / 010-4229-9994</p>
+              <p className="font-medium"><a href={`tel:${SITE.phone}`} className="hover:underline">{SITE.phone}</a> / <a href={`tel:${SITE.mobile}`} className="hover:underline">{SITE.mobile}</a></p>
             </div>
             <div>
               <p className="text-sm text-gray-900 mb-1">운영시간</p>
@@ -45,7 +45,7 @@ export default function DirectionsPage() {
             </div>
           </div>
 
-          <div className="h-80 md:h-96">
+          <div className="h-96 md:h-[28rem]">
             <KakaoMap />
           </div>
         </div>

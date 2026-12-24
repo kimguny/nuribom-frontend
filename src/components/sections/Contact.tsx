@@ -10,14 +10,14 @@ export default function Contact() {
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
           {/* 지도 */}
-          <div className="h-64 md:h-80">
+          <div className="h-80 md:h-96">
             <KakaoMap />
           </div>
           {/* 연락처 */}
           <div className="flex flex-col gap-5 justify-center text-gray-900">
             <div>
               <p className="text-sm text-gray-900">전화</p>
-              <p className="font-medium">031-454-9999 / 010-4229-9994</p>
+              <p className="font-medium"><a href={`tel:${SITE.phone}`} className="hover:underline">{SITE.phone}</a> / <a href={`tel:${SITE.mobile}`} className="hover:underline">{SITE.mobile}</a></p>
             </div>
             <div>
               <p className="text-sm text-gray-900">운영시간</p>

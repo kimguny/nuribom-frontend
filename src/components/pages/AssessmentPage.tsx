@@ -103,7 +103,7 @@ export default function AssessmentPage() {
         <div className="absolute inset-0 bg-black/45" />
         <div className="relative text-center">
           <h1 className="text-3xl md:text-4xl font-bold text-white tracking-wide">검사 프로그램</h1>
-          <p className="text-white/70 text-xs mt-2 tracking-widest">ASSESSMENT PROGRAMS</p>
+          <p className="text-white/85 text-xs mt-2 tracking-widest">ASSESSMENT PROGRAMS</p>
         </div>
       </div>
 
@@ -127,7 +127,7 @@ export default function AssessmentPage() {
                     <ul className="space-y-1">
                       {item.targets.map((target) => (
                         <li key={target} className="flex items-start gap-2 text-sm text-gray-900">
-                          <span className="flex-shrink-0 text-[#6b9e5a] mt-0.5">·</span>
+                          <span className="flex-shrink-0 text-[#4a7a3a] mt-0.5">·</span>
                           {target}
                         </li>
                       ))}

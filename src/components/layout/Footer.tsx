@@ -9,10 +9,10 @@ const FOOTER_LINKS = NAV_ITEMS.flatMap((item) =>
 
 export default function Footer() {
   return (
-    <footer className="bg-[#5a7a48] text-[#e8f5ee] py-10 px-6">
+    <footer className="bg-[#3f5a32] text-[#e8f5ee] py-10 px-6">
       <div className="max-w-5xl mx-auto text-center">
         <nav aria-label="사이트 전체 메뉴" className="mb-6">
-          <ul className="flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs text-[#e8f5ee]/80">
+          <ul className="flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs text-[#e8f5ee]">
             {FOOTER_LINKS.map((link) => (
               <li key={link.href}>
                 <Link href={link.href} className="hover:text-white transition-colors">
@@ -28,10 +28,10 @@ export default function Footer() {
           </ul>
         </nav>
         <p className="font-bold text-lg mb-1">{SITE.name}</p>
-        <p className="text-sm text-[#8ec4aa]">
+        <p className="text-sm text-[#cfe6c4]">
           {SITE.address.full} | {SITE.phone}
         </p>
-        <p className="text-xs text-[#6a9e88] mt-4">
+        <p className="text-xs text-[#b5d3a8] mt-4">
           © 2016–{new Date().getFullYear()} {SITE.name}. All rights reserved.
         </p>
       </div>

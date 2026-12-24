@@ -50,7 +50,7 @@ export default function ProgramDetailPage({ program }: { program: Program }) {
         <div className="absolute inset-0 bg-black/45" />
         <div className="relative text-center">
           <h1 className="text-3xl md:text-4xl font-bold text-white tracking-wide">{program.title}</h1>
-          <p className="text-white/70 text-xs mt-2 tracking-widest">{PROGRAM_SUBTITLES[program.title]}</p>
+          <p className="text-white/85 text-xs mt-2 tracking-widest">{PROGRAM_SUBTITLES[program.title]}</p>
         </div>
       </div>
 

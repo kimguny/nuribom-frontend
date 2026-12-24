@@ -38,15 +38,17 @@ export default function Header() {
             {/* 가운데 - 로고 + 이름 */}
             <div className="flex-1 flex justify-center items-center gap-3 min-w-0">
               <Link href="/" className="flex-shrink-0">
+                {/* 여백을 잘라낸 로고(124×92) — 같은 높이에서 마크가 더 크게 보인다 */}
                 <Image
-                  src="/images/shared/logo.jpg"
+                  src="/images/shared/logo-crop.png"
                   alt="누리봄 아동청소년발달연구소"
-                  width={160}
-                  height={56}
-                  className="h-14 w-auto object-contain"
+                  width={124}
+                  height={92}
+                  priority
+                  className="h-11 md:h-14 w-auto object-contain"
                 />
               </Link>
-              <Link href="/" className="text-sm font-bold no-underline truncate" style={{ color: '#5a7a48' }}>
+              <Link href="/" className="text-base md:text-lg font-bold no-underline truncate tracking-tight" style={{ color: '#4f7a3f' }}>
                 누리봄아동청소년발달연구소
               </Link>
             </div>
@@ -56,7 +58,7 @@ export default function Header() {
         </div>
 
         {/* 하단 초록 반투명 바 - 네비 */}
-        <div className="hidden md:block bg-[#6b9e5a]/70 backdrop-blur-sm h-16">
+        <div className="hidden md:block bg-[#4f7a3f]/95 backdrop-blur-sm h-16">
           <div className="relative h-full flex items-center px-6">
             <nav className="flex items-center gap-3 h-full mx-auto">
               {NAV_ITEMS.map((item) => {
@@ -64,7 +66,7 @@ export default function Header() {
                 const hasChildren = "children" in item && item.children;
                 const isOpen = openDropdown === item.label;
 
-                const navClass = "relative h-full flex items-center gap-1 px-3 text-base text-white/90 hover:text-white hover:bg-white/10 transition-colors font-medium no-underline";
+                const navClass = "relative h-full flex items-center gap-1 px-3 text-base text-white hover:text-white hover:bg-white/10 transition-colors font-medium no-underline";
 
                 return (
                   <div key={item.label} className="relative h-full flex items-center">
@@ -117,7 +119,7 @@ export default function Header() {
               <a
                 key={item.label}
                 href={item.href}
-                className="text-sm text-[#2d5040] hover:text-[#5a9478] transition-colors"
+                className="text-sm text-[#2d5040] hover:text-[#4a7d63] transition-colors"
                 onClick={() => setMenuOpen(false)}
               >
                 {item.label}

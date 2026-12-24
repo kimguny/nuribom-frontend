@@ -28,7 +28,7 @@ export default function AboutPage() {
         <div className="absolute inset-0 bg-black/45" />
         <div className="relative text-center">
           <h1 className="text-3xl md:text-4xl font-bold text-white tracking-wide">인사말</h1>
-          <p className="text-white/70 text-xs mt-2 tracking-widest">GREETING</p>
+          <p className="text-white/85 text-xs mt-2 tracking-widest">GREETING</p>
         </div>
       </div>
 
@@ -60,7 +60,7 @@ export default function AboutPage() {
               믿고 맡길 수 있는 진정성 있는 동반자가 되겠습니다.
             </p>
             <p>감사합니다.</p>
-            <p className="font-semibold text-[#5a9478]">
+            <p className="font-semibold text-[#4a7d63]">
               누리봄아동청소년발달연구소<br />
               소장 엄은영
             </p>
@@ -72,7 +72,7 @@ export default function AboutPage() {
             <ul className="space-y-3 text-sm leading-relaxed">
               {PARTNERS.map((partner) => (
                 <li key={partner.name} className="flex gap-4">
-                  <span className="w-16 flex-shrink-0 text-[#5a9478] font-semibold">{partner.year ?? ""}</span>
+                  <span className="w-16 flex-shrink-0 text-[#4a7d63] font-semibold">{partner.year ?? ""}</span>
                   <span>{partner.name}</span>
                 </li>
               ))}

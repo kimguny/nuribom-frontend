@@ -2,7 +2,7 @@ export default function About() {
   return (
     <section id="about" className="py-24 bg-white px-6">
       <div className="max-w-3xl mx-auto">
-        <h2 className="text-3xl font-bold text-[#5a9478] mb-12 text-center">
+        <h2 className="text-3xl font-bold text-[#4a7d63] mb-12 text-center">
           연구소 소개
         </h2>
         <div className="text-[#2d5040] leading-loose space-y-6">
@@ -30,7 +30,7 @@ export default function About() {
             믿고 맡길 수 있는 진정성 있는 동반자가 되겠습니다.
           </p>
           <p>감사합니다.</p>
-          <p className="font-semibold text-[#5a9478]">
+          <p className="font-semibold text-[#4a7d63]">
             누리봄아동청소년발달연구소<br />
             소장 엄은영
           </p>

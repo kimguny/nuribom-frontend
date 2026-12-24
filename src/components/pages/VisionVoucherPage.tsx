@@ -1,3 +1,4 @@
+import VoucherApplyInfo from "@/components/voucher/VoucherApplyInfo";
 const SERVICE_COSTS = [
   { grade: "1등급", desc: "기초생활수급자, 차상위", government: "126,000원", self: "12,000원" },
   { grade: "2등급", desc: "중위소득 120% 이하", government: "112,000원", self: "28,000원" },
@@ -36,7 +37,7 @@ export default function VisionVoucherPage() {
         <div className="absolute inset-0 bg-black/45" />
         <div className="relative text-center">
           <h1 className="text-3xl md:text-4xl font-bold text-white tracking-wide">아동비전형성지원서비스</h1>
-          <p className="text-white/70 text-xs mt-2 tracking-widest">CHILD VISION FORMATION SUPPORT</p>
+          <p className="text-white/85 text-xs mt-2 tracking-widest">CHILD VISION FORMATION SUPPORT</p>
         </div>
       </div>
 
@@ -65,7 +66,7 @@ export default function VisionVoucherPage() {
             <div className="space-y-1">
               <p className="font-semibold text-gray-900 mb-2">신청기준</p>
               <p>중위소득 140% 이하의 가정</p>
-              <p className="text-[#6b9e5a] text-xs mt-1">서류 절차 없이 신청서만으로 신청 가능</p>
+              <p className="text-[#4a7a3a] text-xs mt-1">서류 절차 없이 신청서만으로 신청 가능</p>
             </div>
             <div className="space-y-1">
               <p className="font-semibold text-gray-900 mb-2">서비스 대상</p>
@@ -74,7 +75,7 @@ export default function VisionVoucherPage() {
             <div className="space-y-1">
               <p className="font-semibold text-gray-900 mb-2">지원기간</p>
               <p>12개월 (1년 추가 연장 가능, 최대 2년)</p>
-              <p className="text-[#6b9e5a] text-xs mt-1">다른 바우처와 중복 사용 가능</p>
+              <p className="text-[#4a7a3a] text-xs mt-1">다른 바우처와 중복 사용 가능</p>
             </div>
             <div className="space-y-1">
               <p className="font-semibold text-gray-900 mb-2">제공 방식</p>
@@ -155,11 +156,16 @@ export default function VisionVoucherPage() {
                 </tbody>
               </table>
             </div>
+            <p className="text-xs text-gray-600 mt-2">금액은 2026년 기준이며, 본인부담금은 소득 등급과 제공기관에 따라 달라질 수 있습니다. 정확한 금액은 상담 시 안내해 드립니다.</p>
           </div>
 
           <div className="text-sm text-gray-900 text-center pb-4">
             관심 있으신 분들은 군포시 당동 누리봄아동청소년발달연구소로 편하게 전화 문의주세요.
           </div>
+
+          <hr className="border-gray-100" />
+
+          <VoucherApplyInfo />
 
         </div>
       </div>

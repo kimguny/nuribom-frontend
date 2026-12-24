@@ -1,3 +1,4 @@
+import VoucherApplyInfo from "@/components/voucher/VoucherApplyInfo";
 const SERVICE_COSTS = [
   { grade: "1등급", government: "162,000원", self: "78,000원" },
   { grade: "2등급", government: "144,000원", self: "96,000원" },
@@ -67,7 +68,7 @@ export default function ChildVoucherPage() {
         <div className="absolute inset-0 bg-black/45" />
         <div className="relative text-center">
           <h1 className="text-3xl md:text-4xl font-bold text-white tracking-wide">우리아이심리지원서비스</h1>
-          <p className="text-white/70 text-xs mt-2 tracking-widest">CHILD PSYCHOLOGICAL SUPPORT SERVICE</p>
+          <p className="text-white/85 text-xs mt-2 tracking-widest">CHILD PSYCHOLOGICAL SUPPORT SERVICE</p>
         </div>
       </div>
 
@@ -142,6 +143,7 @@ export default function ChildVoucherPage() {
                   </tbody>
                 </table>
               </div>
+            <p className="text-xs text-gray-600 mt-2">금액은 2026년 기준이며, 본인부담금은 소득 등급과 제공기관에 따라 달라질 수 있습니다. 정확한 금액은 상담 시 안내해 드립니다.</p>
             </div>
           </div>
 
@@ -153,7 +155,7 @@ export default function ChildVoucherPage() {
             <div className="space-y-4">
               {REQUIREMENTS.map((req) => (
                 <div key={req.number} className="flex gap-4 text-sm">
-                  <span className="flex-shrink-0 font-bold text-[#6b9e5a]">{req.number}</span>
+                  <span className="flex-shrink-0 font-bold text-[#4a7a3a]">{req.number}</span>
                   <div className="space-y-1">
                     <p className="font-medium text-gray-900">{req.criteria}</p>
                     <p className="text-gray-900">{req.documents}</p>
@@ -171,7 +173,7 @@ export default function ChildVoucherPage() {
             <ol className="space-y-2">
               {PRIORITIES.map((item, i) => (
                 <li key={i} className="flex items-start gap-3 text-sm text-gray-900">
-                  <span className="flex-shrink-0 w-6 h-6 rounded-full bg-[#6b9e5a] text-white text-xs flex items-center justify-center font-bold">
+                  <span className="flex-shrink-0 w-6 h-6 rounded-full bg-[#4f7a3f] text-white text-xs flex items-center justify-center font-bold">
                     {i + 1}
                   </span>
                   {item}
@@ -179,6 +181,10 @@ export default function ChildVoucherPage() {
               ))}
             </ol>
           </div>
+
+          <hr className="border-gray-100" />
+
+          <VoucherApplyInfo />
 
         </div>
       </div>

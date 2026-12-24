@@ -30,7 +30,7 @@ export default function TherapistsPage() {
               <h2 className="text-3xl md:text-4xl font-bold text-white tracking-wide">
                 {category.label}
               </h2>
-              <p className="text-white/70 text-xs mt-2 tracking-widest">
+              <p className="text-white/85 text-xs mt-2 tracking-widest">
                 {CATEGORY_SUBTITLES[category.label]}
               </p>
             </div>
@@ -91,11 +91,11 @@ export default function TherapistsPage() {
                           </ul>
                         </div>
                         <div className="pl-3 border-l-2 border-[#5a9478]">
-                          <p className="font-semibold text-[#5a9478] mb-1.5">현재</p>
+                          <p className="font-semibold text-[#4a7d63] mb-1.5">현재</p>
                           <ul className="space-y-1">
                             {director.current.map((c) => (
                               <li key={c} className="flex items-start gap-2 font-medium text-gray-900">
-                                <span className="text-[#5a9478] flex-shrink-0 mt-0.5">·</span>{c}
+                                <span className="text-[#4a7d63] flex-shrink-0 mt-0.5">·</span>{c}
                               </li>
                             ))}
                           </ul>
@@ -165,11 +165,11 @@ export default function TherapistsPage() {
                       </div>
 
                       <div className="pl-3 border-l-2 border-[#5a9478]">
-                        <p className="font-semibold text-[#5a9478] mb-1.5">현재</p>
+                        <p className="font-semibold text-[#4a7d63] mb-1.5">현재</p>
                         <ul className="space-y-1">
                           {therapist.current.map((c) => (
                             <li key={c} className="flex items-start gap-2 font-medium text-gray-900">
-                              <span className="text-[#5a9478] flex-shrink-0 mt-0.5">·</span>{c}
+                              <span className="text-[#4a7d63] flex-shrink-0 mt-0.5">·</span>{c}
                             </li>
                           ))}
                         </ul>

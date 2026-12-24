@@ -1,3 +1,4 @@
+import VoucherApplyInfo from "@/components/voucher/VoucherApplyInfo";
 const ELIGIBILITY = [
   "초중등 교육법에 의한 학교장, 정신건강복지센터장, 가족센터장, 드림스타트센터장, Wee센터장, 청소년상담복지센터, 시군 통합사례관리 추천서를 받은 가족",
   "가족구성원 중 장애인이 있는 가족",
@@ -52,7 +53,7 @@ export default function FamilyVoucherPage() {
         <div className="absolute inset-0 bg-black/45" />
         <div className="relative text-center">
           <h1 className="text-3xl md:text-4xl font-bold text-white tracking-wide">우리가족통합심리지원서비스</h1>
-          <p className="text-white/70 text-xs mt-2 tracking-widest">FAMILY INTEGRATED PSYCHOLOGICAL SUPPORT</p>
+          <p className="text-white/85 text-xs mt-2 tracking-widest">FAMILY INTEGRATED PSYCHOLOGICAL SUPPORT</p>
         </div>
       </div>
 
@@ -91,7 +92,7 @@ export default function FamilyVoucherPage() {
             <div className="space-y-3">
               {ELIGIBILITY.map((item, i) => (
                 <div key={i} className="flex gap-3 text-sm text-gray-900">
-                  <span className="flex-shrink-0 font-bold text-[#6b9e5a]">·</span>
+                  <span className="flex-shrink-0 font-bold text-[#4a7a3a]">·</span>
                   <p>{item}</p>
                 </div>
               ))}
@@ -150,11 +151,16 @@ export default function FamilyVoucherPage() {
                 </tbody>
               </table>
             </div>
+            <p className="text-xs text-gray-600 mt-2">금액은 2026년 기준이며, 본인부담금은 소득 등급과 제공기관에 따라 달라질 수 있습니다. 정확한 금액은 상담 시 안내해 드립니다.</p>
           </div>
 
           <div className="text-sm text-gray-900 text-center pb-4">
             궁금하신 사항은 언제든지 누리봄아동청소년발달연구소로 문의 주세요.
           </div>
+
+          <hr className="border-gray-100" />
+
+          <VoucherApplyInfo />
 
         </div>
       </div>

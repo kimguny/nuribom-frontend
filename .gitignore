@@ -46,3 +46,6 @@ next-env.d.ts
 # 네이버 블로그 받아 둔 글 (scripts/fetch-blog.mjs)
 /.blog-cache/
 CLAUDE.local.md
+
+# 첫 화면 영상 원본(4K) — 사이트에는 public/videos/ 의 압축본만 쓴다
+/4933897_Person_People_3840x2160.mp4

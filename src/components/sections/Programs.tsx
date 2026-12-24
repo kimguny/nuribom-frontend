@@ -10,7 +10,7 @@ export default function Programs() {
   return (
     <section id="programs" className="py-24 bg-[#edf7e3] px-6">
       <div className="max-w-3xl mx-auto">
-        <h2 className="text-3xl font-bold text-[#5a9478] mb-12 text-center">
+        <h2 className="text-3xl font-bold text-[#4a7d63] mb-12 text-center">
           프로그램
         </h2>
 
@@ -37,7 +37,7 @@ export default function Programs() {
                     </p>
                   </div>
                   {program.detail && (
-                    <span className="ml-6 text-[#5a9478] text-lg flex-shrink-0">
+                    <span className="ml-6 text-[#4a7d63] text-lg flex-shrink-0">
                       {isOpen ? "▲" : "▼"}
                     </span>
                   )}
@@ -47,11 +47,11 @@ export default function Programs() {
                   <div className="px-8 pb-8 text-sm text-[#2d5040] leading-relaxed space-y-6 border-t border-[#c8e6d5]">
                     <p className="whitespace-pre-line pt-6">{program.detail.description}</p>
                     <div>
-                      <p className="font-semibold text-[#5a9478] mb-2">이런 아이에게 필요합니다</p>
+                      <p className="font-semibold text-[#4a7d63] mb-2">이런 아이에게 필요합니다</p>
                       <ul className="space-y-2">
                         {program.detail.targets.map((target) => (
                           <li key={target} className="flex items-start gap-2">
-                            <span className="text-[#5a9478] mt-0.5">·</span>
+                            <span className="text-[#4a7d63] mt-0.5">·</span>
                             {target}
                           </li>
                         ))}
@@ -59,11 +59,11 @@ export default function Programs() {
                     </div>
                     {"goals" in program.detail && (
                       <div>
-                        <p className="font-semibold text-[#5a9478] mb-2">치료 목표</p>
+                        <p className="font-semibold text-[#4a7d63] mb-2">치료 목표</p>
                         <ul className="space-y-2">
                           {(program.detail as { goals: string[] }).goals.map((goal) => (
                             <li key={goal} className="flex items-start gap-2">
-                              <span className="text-[#5a9478] mt-0.5">·</span>
+                              <span className="text-[#4a7d63] mt-0.5">·</span>
                               {goal}
                             </li>
                           ))}

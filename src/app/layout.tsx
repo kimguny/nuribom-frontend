@@ -1,16 +1,18 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { SITE } from "@/constants/site";
 import { PAGE_SEO, pageMetadata } from "@/lib/seo";
 
+export const viewport: Viewport = {
+  themeColor: "#6b9e5a",
+};
+
 export const metadata: Metadata = {
   ...pageMetadata(PAGE_SEO.home),
   metadataBase: new URL(SITE.url),
-  icons: {
-    icon: SITE.logo,
-  },
+  // 파비콘은 src/app/icon.svg(탭) · apple-icon.png(아이폰 홈 화면) 파일로 자동 연결된다.
   // 검색엔진 소유확인 태그 — 지우면 서치콘솔·서치어드바이저 소유권이 풀린다.
   verification: {
     google: "qgLWwQYhZThHCGRibTYVHySJLNeoIWl8Ti0vHJmxaKM",
