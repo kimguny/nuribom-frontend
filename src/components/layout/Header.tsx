@@ -85,9 +85,9 @@ export default function Header() {
                       </Link>
                     )}
 
-                    {/* 드롭다운 */}
-                    {hasChildren && isOpen && (
-                      <div className="absolute top-full left-0 pt-1 z-50">
+                    {/* 드롭다운 - 검색엔진이 하위 링크를 찾도록 항상 렌더링하고 CSS 로만 숨긴다 */}
+                    {hasChildren && (
+                      <div className={`absolute top-full left-0 pt-1 z-50 ${isOpen ? "" : "hidden"}`}>
                         <ul className="bg-white shadow-lg overflow-hidden min-w-[160px] w-max py-1">
                           {item.children!.map((child) => (
                             <li key={child.href}>
@@ -174,20 +174,18 @@ export default function Header() {
                       <span>{item.label}</span>
                       <ChevronDown size={15} className={`transition-transform duration-200 ${isOpen ? "rotate-180" : ""}`} />
                     </button>
-                    {isOpen && (
-                      <div className="bg-gray-50">
-                        {item.children!.map((child) => (
-                          <Link
-                            key={child.href}
-                            href={child.href}
-                            className="block px-10 py-3 text-sm text-gray-600 hover:bg-gray-100 hover:text-gray-900 transition-colors"
-                            onClick={() => { setSidebarOpen(false); setSidebarDropdown(null); }}
-                          >
-                            {child.label}
-                          </Link>
-                        ))}
-                      </div>
-                    )}
+                    <div className={`bg-gray-50 ${isOpen ? "" : "hidden"}`}>
+                      {item.children!.map((child) => (
+                        <Link
+                          key={child.href}
+                          href={child.href}
+                          className="block px-10 py-3 text-sm text-gray-600 hover:bg-gray-100 hover:text-gray-900 transition-colors"
+                          onClick={() => { setSidebarOpen(false); setSidebarDropdown(null); }}
+                        >
+                          {child.label}
+                        </Link>
+                      ))}
+                    </div>
                   </>
                 ) : (
                   <Link

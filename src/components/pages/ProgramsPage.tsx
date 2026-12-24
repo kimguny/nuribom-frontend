@@ -17,6 +17,7 @@ export default function ProgramsPage() {
       className="pt-16 min-h-screen"
       style={{ backgroundImage: "url('/images/shared/about-bg.jpg')", backgroundSize: "cover", backgroundPosition: "center", backgroundAttachment: "fixed" }}
     >
+      <h1 className="sr-only">치료 프로그램</h1>
       {PROGRAMS.map((program, index) => (
         <div key={program.title} id={program.title} className="scroll-mt-16 md:scroll-mt-32">
           {/* 프로그램 타이틀 배너 */}

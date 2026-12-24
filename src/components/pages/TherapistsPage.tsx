@@ -12,6 +12,7 @@ const CATEGORY_SUBTITLES: Record<string, string> = {
 export default function TherapistsPage() {
   return (
     <main className="pt-16 min-h-screen bg-white">
+      <h1 className="sr-only">치료진 소개</h1>
       {THERAPIST_CATEGORIES.map((category, index) => (
         <div key={category.label} className="mb-16">
           {/* 분야 제목 - 배경 이미지 */}
