@@ -11,6 +11,10 @@ export const metadata: Metadata = {
   icons: {
     icon: SITE.logo,
   },
+  // 검색엔진 소유확인 태그 — 지우면 서치콘솔·서치어드바이저 소유권이 풀린다.
+  verification: {
+    google: "qgLWwQYhZThHCGRibTYVHySJLNeoIWl8Ti0vHJmxaKM",
+  },
 };
 
 // 화면(오시는 길·푸터)에 적힌 사실과 같은 값만 넣는다. 일요일·공휴일 운영은 확인 전이라 뺐다.
