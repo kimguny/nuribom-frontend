@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   // 검색엔진 소유확인 태그 — 지우면 서치콘솔·서치어드바이저 소유권이 풀린다.
   verification: {
     google: "qgLWwQYhZThHCGRibTYVHySJLNeoIWl8Ti0vHJmxaKM",
+    other: { "naver-site-verification": "f71b0bd3da066f381a9cdc95cfda0c2b3b91561f" },
   },
 };
 
