@@ -14,7 +14,7 @@ Next.js 16(App Router) + Tailwind v4, `output: "export"` 정적 사이트. 대�
 | 치료 프로그램 | `src/constants/programs.ts`, 관련 링크는 `src/components/pages/ProgramDetailPage.tsx` (`RELATED_LINKS`) |
 | 검사 프로그램 | `src/components/pages/AssessmentPage.tsx` |
 | 바우처 3종 | `src/components/pages/{Child,Family,Vision}VoucherPage.tsx` |
-| 운영시간·주차 | `src/components/sections/Contact.tsx`, `src/components/pages/DirectionsPage.tsx` |
+| 운영시간 | `src/components/sections/Contact.tsx`, `src/components/pages/DirectionsPage.tsx` (주차 문구는 `site.ts`) |
 | 메뉴 | `src/constants/nav.ts` |
 
 ## "네이버 블로그 보고 홈페이지 업데이트해 줘" 요청을 받으면
@@ -36,7 +36,8 @@ Next.js 16(App Router) + Tailwind v4, `output: "export"` 정적 사이트. 대�
 
 ### 블로그를 그대로 믿으면 안 되는 것
 - **치료진 명단**: 블로그 소개 글이 실제와 다를 때가 있다(2026-12 기준: 김미라 선생님은 퇴사했지만 블로그에 남아 있고, 엄혜린·노현영·이은솔 선생님은 근무 중이지만 소개 글에 없다). 사람을 넣거나 뺄 때는 반드시 센터에 확인한다.
-- **운영시간·주차**: 블로그에 없거나 오래된 글뿐이다. 센터 확인 없이 바꾸지 않는다.
+- **주차**: 블로그 문구를 따른다(사업주 결정 2026-12-25). 값은 `site.ts` 의 `parking`.
+- **운영시간**: 블로그에 없다. 센터 확인 없이 바꾸지 않는다.
 - **바우처 금액**: 해마다·지자체마다 바뀐다. 그해 군포시 공고 글의 숫자만 쓰고, 연도를 함께 적는다.
 
 ### 쓰는 원칙 (AEO·SEO 보고서, 2026-12)

@@ -30,7 +30,7 @@ export default function Contact() {
             </div>
             <div>
               <p className="text-sm text-gray-900">주차</p>
-              <p className="font-medium">지하 9대 / 건물 뒤 공영주차장 이용 가능</p>
+              <p className="font-medium">{SITE.parking}</p>
             </div>
             <div>
               <p className="text-sm text-gray-900">주소</p>

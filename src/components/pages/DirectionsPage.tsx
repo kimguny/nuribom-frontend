@@ -32,7 +32,7 @@ export default function DirectionsPage() {
             </div>
             <div>
               <p className="text-sm text-gray-900 mb-1">주차</p>
-              <p className="font-medium">건물 뒤 공영주차장 이용 가능합니다.</p>
+              <p className="font-medium">{SITE.parking}</p>
             </div>
             <div>
               <p className="text-sm text-gray-900 mb-1">전화</p>

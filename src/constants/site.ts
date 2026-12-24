@@ -16,6 +16,8 @@ export const SITE = {
     lot: "당동 971-2",
     landmark: "당동중학교 맞은편 굿모닝 한의원 건물 4층",
   },
+  // 주차 안내 — 네이버 블로그 글(2023-09-05) 문구 기준. 홈·오시는 길 공용
+  parking: "건물 뒤 공영주차장 이용 가능합니다.",
   foundingDate: "2016-08",
   areaServed: ["군포시", "안양시", "의왕시"],
   blog: "https://blog.naver.com/nuribom4242",
